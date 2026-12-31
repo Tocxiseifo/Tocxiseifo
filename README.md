@@ -93,7 +93,6 @@ My portfolio, built with React 19, TypeScript, Vite, Tailwind CSS, Material UI, 
 ## Contact
 
 - **Email:** [seifahmad200811@gmail.com](mailto:seifahmad200811@gmail.com)
-- **LinkedIn:** [https://www.linkedin.com/in/seif-venom-19646a438
-- (https://www.linkedin.com/in/seif-venom-19646a438)
+- **LinkedIn:** [https://www.linkedin.com/in/seif-venom-19646a438](https://www.linkedin.com/in/seif-venom-19646a438)
 - **Portfolio:** [my-new-portfolio-gamma-eight.vercel.app](https://my-new-portfolio-gamma-eight.vercel.app/)
 - **Location:** Alexandria, Egypt
