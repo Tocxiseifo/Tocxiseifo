@@ -42,7 +42,7 @@ My work focuses on complete features: typed front ends, JWT authentication and r
 
 A social platform with a Next.js 16 App Router front end and an Express 5 / MongoDB API. Uses feature-based frontend modules, server-side data fetching, cookie-based JWT authentication, comments, likes, follows, and real-time Socket.IO notifications.
 
-**Stack:** Next.js 16 · React 19 · TypeScript · Tailwind CSS · Express 5 · MongoDB · Socket.IO  
+**Stack:** Next.js 16 · React 19 · TypeScript · Tailwind CSS · Express 5 · MongoDB · Socket.IO\
 [Live Demo](https://vesper-phi-five.vercel.app/) · [Frontend](https://github.com/Tocxiseifo/vesper) · [API](https://github.com/Tocxiseifo/vesper-api)
 
 ### [Online Coaching Platform](https://yahia-online-coaching-application-f.vercel.app/) — Role-Based Coaching
@@ -55,14 +55,14 @@ A coaching platform for coaches and trainees with a React 19 + TypeScript SPA an
 
 A responsive storefront built with React, TypeScript, Vite, Tailwind CSS, and Material UI. Fetches products from the Fake Store API and keeps cart and favorites in React Context and `localStorage`.
 
-**Stack:** React · TypeScript · Vite · Tailwind CSS · Material UI · Axios · React Router  
+**Stack:** React · TypeScript · Vite · Tailwind CSS · Material UI · Axios · React Router\
 [Live Demo](https://e-commerce-sigma-snowy.vercel.app/) · [Code](https://github.com/Tocxiseifo/shoply)
 
 ### Commerce Platform — Full-Stack E-Commerce
 
 A Next.js and TypeScript storefront backed by an Express 5 / MongoDB API with JWT authentication, product, cart, and order endpoints. The front end is configured through an environment variable rather than a hard-coded API URL.
 
-**Stack:** Next.js 16 · TypeScript · Express 5 · MongoDB · Mongoose · JWT  
+**Stack:** Next.js 16 · TypeScript · Express 5 · MongoDB · Mongoose · JWT\
 [Web](https://github.com/Tocxiseifo/commerce-web) · [API](https://github.com/Tocxiseifo/commerce-api)
 
 ### [Personal Portfolio](https://my-new-portfolio-gamma-eight.vercel.app/)
