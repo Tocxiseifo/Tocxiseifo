@@ -17,7 +17,7 @@ My work focuses on complete features: typed front ends, JWT authentication and r
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white)
+![Shadcn UI](https://img.shields.io/badge/Shadcn UI-007FFF?style=flat-square&logo=mui&logoColor=white)
 
 **Backend & Data**
 
